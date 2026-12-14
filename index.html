@@ -7,9 +7,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO -->
-    <title>Roses Florist | Karangan bunga Pandaan Toko </title>
+    <title>Toko Bunga Pandaan &amp; Florist Pandaan | Roses Florist</title>
 
-    <meta name="description" content="Cari toko bunga di Pandaan? Roses Florist menyediakan buket bunga, papan bunga, dan karangan bunga untuk wisuda, pernikahan, duka cita, dan berbagai acara spesial.">
+    <meta name="description" content="Roses Florist adalah toko bunga di Pandaan untuk karangan bunga, papan bunga, dan buket bunga, termasuk buket wisuda. Kunjungi kami di Pesantren, Pandaan.">
 
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://rosesflorist.vercel.app/">
@@ -20,6 +20,11 @@
     <meta property="og:description" content="Pesan buket bunga, papan bunga, dan karangan bunga di Roses Florist Pandaan.">
     <meta property="og:url" content="https://rosesflorist.vercel.app/">
     <meta property="og:locale" content="id_ID">
+    <meta property="og:image" content="https://rosesflorist.vercel.app/assets/hero-board.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Toko Bunga Pandaan &amp; Florist Pandaan | Roses Florist">
+    <meta name="twitter:description" content="Karangan bunga, papan bunga, dan buket bunga dari Roses Florist di Pandaan.">
+    <meta name="twitter:image" content="https://rosesflorist.vercel.app/assets/hero-board.png">
 
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -34,6 +39,7 @@
       "name": "Roses Florist",
       "url": "https://rosesflorist.vercel.app/",
       "description": "Toko bunga di Pandaan yang menyediakan buket bunga, papan bunga, dan karangan bunga.",
+      "image": "https://rosesflorist.vercel.app/assets/hero-board.png",
       "telephone": "+6287739876027",
       "email": "rosesflorist608@gmail.com",
       "address": {
@@ -47,7 +53,11 @@
       "sameAs": [
         "https://www.instagram.com/rosesflorist.pandaan/",
         "https://www.tiktok.com/@rosesflorist.pandaan"
-      ]
+      ],
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Pandaan"
+      }
     }
     </script>
 </head>
@@ -58,7 +68,7 @@
         <div class="container nav-container">
             <a href="#/" class="logo-link" aria-label="Beranda Roses Florist">
                 <img src="assets/logo.png" alt="Logo Roses Florist" class="site-logo-img" id="site-logo-img" onerror="this.style.display='none'">
-                <h1 class="logo-text">Roses<span>Florist</span></h1>
+                <span class="logo-text">Roses<span>Florist</span></span>
             </a>
             
             <nav class="main-nav" id="main-navigation" aria-label="Navigasi Halaman">
@@ -94,15 +104,15 @@
                     <span class="hero-petal hero-petal-two"></span>
                 </div>
                 <div class="hero-image-wrapper">
-                    <img src="assets/hero-board.png" alt="Papan Bunga Standing Premium Roses Florist" class="hero-img" onerror="this.src='assets/board-wedding.jpg'">
+                    <img src="assets/hero-board.png" alt="Papan bunga standing Roses Florist Pandaan" class="hero-img" fetchpriority="high" onerror="this.src='assets/board-wedding.jpg'">
                 </div>
                 <div class="hero-content">
                     <span class="hero-kicker"><span></span> Florist premium di Pandaan</span>
-                    <h2 class="hero-tagline" style="font-family: var(--font-serif); font-size: 3rem; font-weight: 700; line-height: 1.2;">
+                    <h1 class="hero-tagline" style="font-family: var(--font-serif); font-size: 3rem; font-weight: 700; line-height: 1.2;">
                         Rangkaian indah untuk <em>momen yang bermakna.</em>
-                    </h2>
+                    </h1>
                     <p class="hero-description" style="font-size: 1.05rem; margin-top: 1rem; color: var(--color-muted); line-height: 1.6;">
-                        Penyedia karangan papan bunga standing premium dengan desain editorial minimalis modern. Kami merangkai keindahan mawar dan pikok segar untuk menyempurnakan setiap ucapan selamat, sukacita, dan simpati terdalam Anda.
+                        Roses Florist adalah florist dan toko bunga di Pandaan yang melayani karangan bunga dan papan bunga standing untuk ucapan selamat, pernikahan, serta duka cita. Kami juga menyediakan buket bunga, termasuk buket wisuda, untuk momen istimewa Anda.
                     </p>
                     <div class="hero-cta-buttons" style="display: flex; gap: 1rem; margin-top: 2rem;">
                         <a href="#/katalog" class="hero-btn" style="background-color: var(--color-primary-sage); border-color: var(--color-primary-sage); box-shadow: none;">Lihat Katalog</a>
@@ -168,21 +178,21 @@
                 </div>
                 <div class="premium-kategori-grid">
                     <div class="kategori-card-premium" onclick="katalogFilterByCategory('Karangan Bunga Ucapan Selamat')">
-                        <img src="assets/board-anniversary.jpg" alt="Karangan Bunga Ucapan Selamat" onerror="this.src='assets/hero-board.png'">
+                        <img src="assets/board-anniversary.jpg" alt="Karangan bunga papan ucapan selamat di Pandaan" loading="lazy" onerror="this.src='assets/hero-board.png'">
                         <div class="kategori-card-overlay">
                             <h3>Ucapan Selamat</h3>
                             <span>Grand Opening & Wisuda</span>
                         </div>
                     </div>
                     <div class="kategori-card-premium" onclick="katalogFilterByCategory('Karangan Bunga Duka Cita')">
-                        <img src="assets/board-wedding.jpg" alt="Karangan Bunga Duka Cita" onerror="this.src='assets/hero-board.png'">
+                        <img src="assets/board-wedding.jpg" alt="Karangan bunga papan duka cita Roses Florist" loading="lazy" onerror="this.src='assets/hero-board.png'">
                         <div class="kategori-card-overlay">
                             <h3>Duka Cita</h3>
                             <span>Simpati & Belasungkawa</span>
                         </div>
                     </div>
                     <div class="kategori-card-premium" onclick="katalogFilterByCategory('Karangan Bunga Happy Wedding')">
-                        <img src="assets/board-wedding1.png" alt="Karangan Bunga Happy Wedding" onerror="this.src='assets/board-wedding.jpg'">
+                        <img src="assets/board-wedding1.png" alt="Papan bunga ucapan happy wedding Roses Florist" loading="lazy" onerror="this.src='assets/board-wedding.jpg'">
                         <div class="kategori-card-overlay">
                             <h3>Happy Wedding</h3>
                             <span>Pernikahan & Resepsi</span>
@@ -353,7 +363,7 @@
                         <p>Setiap papan bunga dirangkai langsung oleh tim kami dengan bunga segar pilihan, memastikan tampilan tetap segar dan indah saat tiba di lokasi acara Anda.</p>
                     </div>
                     <div class="about-story-image">
-                        <img src="assets/hero-board.png" alt="Proses Merangkai Papan Bunga Roses Florist" onerror="this.style.display='none'">
+                        <img src="assets/hero-board.png" alt="Rangkaian papan bunga Roses Florist Pandaan" loading="lazy" onerror="this.style.display='none'">
                     </div>
                 </div>
 
